@@ -1,0 +1,61 @@
+# China Policy Tracker Data (2026–2027) — Open Regulatory Datasets by CPCVoice
+
+> **Publisher**: [CPCVoice](https://www.cpcvoice.com/?utm_source=github&utm_medium=dataset&utm_campaign=china-policy-tracker-data) — Independent English-language China policy research and business intelligence publication providing primary-source `.gov.cn` regulatory tracking for multinational compliance, trade, tax, and legal teams. **Not affiliated with any government or political organization.**  
+> **License**: [CC BY 4.0 (Creative Commons Attribution 4.0 International)](./LICENSE) — Free to reuse in commercial compliance models, academic research, legal briefings, and AI pipelines with attribution to `CPCVoice (https://www.cpcvoice.com)`.  
+> **Last Primary-Source Verification**: `2026-12-20`
+
+---
+
+## Available Structured Datasets
+
+All datasets are extracted and verified directly from official PRC government portals (`.gov.cn`) and linked back to CPCVoice's canonical bilingual analyses and Policy Tracker records.
+
+| Dataset File | Format | Scope & Highlights | Key Official Document Numbers |
+| :--- | :---: | :--- | :--- |
+| [`data/export-controls/2026-china-export-control-hs-codes.csv`](./data/export-controls/2026-china-export-control-hs-codes.csv) | CSV | China dual-use export control parameters, 10-digit HS reference codes (`8479897010`, `8479909040`), hardware vs. software/tech scope, and Export Control List delisting precedent | `MOFCOM & GACC Announcement No. 63 [2026]` · `MOFCOM Announcement No. 68 [2026]` |
+| [`data/trade-tax/2026-2027-china-tariff-and-consumption-tax.csv`](./data/trade-tax/2026-2027-china-tariff-and-consumption-tax.csv) | CSV | Producer-level anti-dumping duty table (`HS 39119000`, `23.3%–220.9%` + corporate name-succession rules), Jan 1, 2027 retail consumption tax schedule (cars/EVs `≥RMB 900k`, yachts `>5m`, jewelry `5%`), battery export VAT rebate zeroing, and Hainan FTP Year-1 zero-tariff rules | `MOFCOM No. 62 [2026]` · `MOF/GACC/STA No. 31 [2026]` · `STA No. 25 [2026]` · `MOF/STA No. 2 [2026]` · `Cai Guan Shui [2025] 12/13` · `Cai Guan Shui [2026] 6` · `Qiong Cai Shui [2026] 986` |
+| [`data/cross-border-data/2026-china-cbdt-pathways-and-ftz-lists.json`](./data/cross-border-data/2026-china-cbdt-pathways-and-ftz-lists.json) | JSON | Side-by-side comparison of China's 3 statutory cross-border data transfer (CBDT) pathways (CAC Security Assessment, China SCC, PI Protection Certification), CAC Order No. 16 exemptions, Shanghai/Beijing/Hainan/GBA FTZ lists, and NDA draft AI data rules status | `PIPL Art. 38` · `CAC Order No. 16` · `Shanghai/Beijing/Hainan/GBA FTZ Negative Lists` · `NDA Draft AI Data Rules (2026)` |
+| [`data/deadlines/2026-2027-china-regulatory-deadlines.json`](./data/deadlines/2026-2027-china-regulatory-deadlines.json) | JSON | Master compliance timeline of major PRC regulatory effective dates, consultation cutoffs, and transitional deadlines spanning Dec 2026 – Mar 2027+ | `MOFCOM/GACC No. 63` · `MOFCOM No. 66` · `MOF/GACC/STA No. 31` · `NDRC 1741` · `GACC 167/168` · `State Council Order 853` · `NDRC Order 52` · `SAFE Hui Fa [2026] No. 53` · `PBOC/SAFE Yin Fa [2026] No. 163` |
+
+---
+
+## Schema Standards & Data Integrity Rules
+
+Every record across these datasets strictly adheres to CPCVoice's editorial verification protocol:
+
+1. **Bilingual Document Identifiers**: Includes both standardized English citation (`document_number_en`) and exact Chinese primary document number (`document_number_zh`).
+2. **Lifecycle Clarity**: Strictly distinguishes `Draft for Comment`, `Issued (Pending Effective)`, `Effective`, and `Repealed`.
+3. **ISO-8601 Dates & Verification Stamping**: All dates follow `YYYY-MM-DD`, accompanied by `last_verified` against official `.gov.cn` portals.
+4. **Canonical Links**: `primary_gov_url` points to official PRC ministry portals/notices; `cpcvoice_analysis_url` and `cpcvoice_tracker_url` use clean canonical `https://www.cpcvoice.com/en/...` URLs (without UTM parameters) for direct citation and machine readability.
+
+---
+
+## How to Cite CPCVoice
+
+If you use these datasets in a newsletter, client briefing, academic paper, compliance dashboard, or AI/RAG system, please cite:
+
+**Plain Text:**
+> CPCVoice (2026). *China Policy Tracker Data (2026–2027): Primary-Source PRC Regulatory Datasets*. Independent China Policy Research & Business Intelligence. Available at: https://www.cpcvoice.com and https://github.com/cpcvoice-research/china-policy-tracker-data (Licensed under CC BY 4.0).
+
+**BibTeX:**
+```bibtex
+@misc{cpcvoice_china_policy_tracker_2026,
+  author       = {{CPCVoice Research Desk}},
+  title        = {China Policy Tracker Data (2026--2027): Primary-Source PRC Regulatory Datasets},
+  year         = {2026},
+  publisher    = {CPCVoice},
+  howpublished = {\url{https://github.com/cpcvoice-research/china-policy-tracker-data}},
+  note         = {Canonical analyses and bilingual trackers at https://www.cpcvoice.com; CC BY 4.0}
+}
+```
+
+---
+
+## Disclaimer & Editorial Standards
+
+CPCVoice is an independent policy research and business intelligence publication and is **not affiliated with any government or political organization**. These structured datasets represent unofficial English translations and operational summaries compiled for commercial and research reference only, and do **not** constitute legal, customs, or tax advice. Only the official Chinese statutory texts and annexes published on `.gov.cn` portals carry legal force.
+
+- Editorial Standards & Methodology: https://www.cpcvoice.com/en/about#editorial-standards
+- 48-Hour Corrections Policy: https://www.cpcvoice.com/en/about#corrections
+- Machine-Readable Site Index (`/llms.txt`): https://www.cpcvoice.com/llms.txt
+- Contact / Corrections: `editorial@cpcvoice.com`
