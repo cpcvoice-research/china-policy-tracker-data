@@ -1,0 +1,135 @@
+{
+  "dataset_metadata": {
+    "title": "China Cross-Border Data Transfer (CBDT) Legal Pathways & FTZ Negative Lists (2026)",
+    "publisher": "CPCVoice (Independent China Policy Research & Business Intelligence — Not Affiliated with Any Government)",
+    "license": "CC BY 4.0",
+    "last_verified": "2026-12-20",
+    "canonical_primer_url": "https://www.cpcvoice.com/en/primers/china-cross-border-data-pathways-compared-2026",
+    "canonical_special_report_url": "https://www.cpcvoice.com/en/special-reports/china-cross-border-data-compliance-2026",
+    "primary_gov_sources": [
+      "https://www.cac.gov.cn",
+      "https://www.npc.gov.cn",
+      "https://www.nda.gov.cn"
+    ],
+    "disclaimer": "Unofficial English regulatory reference compiled by CPCVoice. Verify binding PRC statutory text on official .gov.cn portals before executing cross-border data transfers."
+  },
+  "statutory_pathways": [
+    {
+      "pathway_id": "cac-security-assessment",
+      "name_en": "CAC Security Assessment",
+      "name_zh": "数据出境安全评估",
+      "document_number_en": "PIPL Art. 38; CAC Measures for Security Assessment of Outbound Data Transfers; CAC Order No. 16",
+      "document_number_zh": "《个人信息保护法》第38条；网信办第16号令（《促进和规范数据跨境流动规定》）",
+      "issuing_authority": "Cyberspace Administration of China (CAC)",
+      "lifecycle_status": "Effective",
+      "volume_and_scope_thresholds": "Applies to all Critical Information Infrastructure Operators (CIIOs), ANY export of Important Data, or non-CIIO annual cumulative exports (counted from Jan 1) of >=1,000,000 individuals' non-sensitive personal information (PI) or >=10,000 individuals' sensitive PI.",
+      "review_timeline": "5 working days completeness check + 45 working days substantive review (extensible for complex filings)",
+      "validity_period": "3 years (renewable for an additional 3 years upon application before expiry)",
+      "compliance_actions": [
+        "Complete outbound data transfer self-assessment report",
+        "Execute legally binding data transfer agreement with overseas recipient",
+        "File with National CAC via provincial CAC counterpart"
+      ],
+      "primary_gov_url": "https://www.cac.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/primers/china-cross-border-data-pathways-compared-2026"
+    },
+    {
+      "pathway_id": "china-standard-contract-scc",
+      "name_en": "China Standard Contract (SCC) Filing",
+      "name_zh": "个人信息出境标准合同备案",
+      "document_number_en": "PIPL Art. 38; CAC Measures for the Standard Contract for Outbound Transfer of Personal Information; CAC Order No. 16",
+      "document_number_zh": "《个人信息保护法》第38条；网信办第16号令",
+      "issuing_authority": "Cyberspace Administration of China (CAC)",
+      "lifecycle_status": "Effective",
+      "volume_and_scope_thresholds": "Non-CIIOs exporting NO Important Data, with annual cumulative exports (since Jan 1) of 100,000 to <1,000,000 individuals' non-sensitive PI, OR <10,000 individuals' sensitive PI.",
+      "review_timeline": "Submit filing within 10 working days of contract effective date; provincial CAC completes review within 15 working days",
+      "validity_period": "Tied to underlying contract term (re-filing required upon material scope/recipient changes)",
+      "compliance_actions": [
+        "Execute verbatim CAC Standard Contract template without altering core obligations",
+        "Complete Personal Information Protection Impact Assessment (PIA)",
+        "Submit online filing to provincial CAC"
+      ],
+      "primary_gov_url": "https://www.cac.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/primers/china-cross-border-data-pathways-compared-2026"
+    },
+    {
+      "pathway_id": "pi-protection-certification",
+      "name_en": "Personal Information Protection Certification",
+      "name_zh": "个人信息保护认证",
+      "document_number_en": "PIPL Art. 38; CAC Order No. 16",
+      "document_number_zh": "《个人信息保护法》第38条；网信办第16号令",
+      "issuing_authority": "CAC-accredited certification bodies",
+      "lifecycle_status": "Effective",
+      "volume_and_scope_thresholds": "Same volume band as China SCC (non-CIIOs, ZERO Important Data, 100,000 to <1,000,000 non-sensitive PI or <10,000 sensitive PI since Jan 1); strong fit for intra-group MNC transfers and offshore entities subject to PIPL Art. 3(2).",
+      "review_timeline": "Approximately 60-90 days accredited technical & governance audit, plus annual surveillance",
+      "validity_period": "3 years (with annual surveillance review)",
+      "compliance_actions": [
+        "Engage accredited PRC certification institution",
+        "Establish binding intra-group data governance rules and DPO accountability",
+        "Maintain annual audit readiness"
+      ],
+      "primary_gov_url": "https://www.cac.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/primers/china-cross-border-data-pathways-compared-2026"
+    }
+  ],
+  "cac_order_16_exemptions": {
+    "document_number_en": "CAC Order No. 16 (Provisions on Promoting and Regulating Cross-Border Data Flows, Arts. 3-5)",
+    "document_number_zh": "网信办第16号令（《促进和规范数据跨境流动规定》第3-5条）",
+    "lifecycle_status": "Effective",
+    "exempt_scenarios": [
+      "Non-PI operational data generated in international trade, cross-border transport, academic cooperation, transnational manufacturing, and marketing (provided no Important Data)",
+      "Overseas-collected PI transiting China for processing without introducing domestic PI or Important Data",
+      "Necessary PI exports to conclude or perform a contract to which the individual is a party (cross-border shopping, flight/hotel booking, visa processing)",
+      "Cross-border HR management exports strictly necessary under lawfully adopted labor rules or collective contracts",
+      "Emergency exports necessary to protect natural persons' life, health, or property safety",
+      "Non-CIIOs exporting <100,000 individuals' non-sensitive PI cumulatively since Jan 1 (zero sensitive PI and zero Important Data)"
+    ],
+    "mandatory_residual_obligations": "Exemptions waive CAC filing/assessment only; data handlers must still satisfy PIPL separate consent, notice, PIA, and Jan 1 annual volume tracking.",
+    "primary_gov_url": "https://www.cac.gov.cn",
+    "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/cac-cross-border-data-relaxation-rules"
+  },
+  "ftz_and_regional_lists": [
+    {
+      "zone_id": "shanghai-citywide-lingang",
+      "name_en": "Shanghai Citywide & Lingang FTZ Data Negative List",
+      "name_zh": "上海全市及临港新片区数据出境负面清单",
+      "lifecycle_status": "Effective",
+      "effective_date": "2026-04",
+      "covered_sectors": ["Reinsurance", "International shipping", "International trade", "Meteorology", "Automotive", "Finance", "Biopharma"],
+      "key_mechanism": "Citywide rollout in April 2026 with cross-FTZ mutual recognition; data outside listed negative-list items may be exported without CAC security assessment or SCC filing.",
+      "primary_gov_url": "https://www.cac.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/shanghai-lingang-ftz-data-negative-list"
+    },
+    {
+      "zone_id": "beijing-ftz-two-zones",
+      "name_en": "Beijing FTZ & 'Two Zones' Data Negative List",
+      "name_zh": "北京自贸试验区及“两区”数据出境负面清单",
+      "lifecycle_status": "Effective",
+      "covered_sectors": ["Automotive", "Pharmaceutical clinical trials", "Civil aviation", "Retail", "Artificial intelligence"],
+      "key_mechanism": "Exempts qualifying Beijing FTZ/'Two Zones' entities from CAC filings for non-listed data categories while maintaining internal audit logs.",
+      "primary_gov_url": "https://www.cac.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/beijing-ftz-cross-border-data-list"
+    },
+    {
+      "zone_id": "hainan-ftp-and-gba-scc",
+      "name_en": "Hainan FTP Negative List & Greater Bay Area (GBA) Standard Contract",
+      "name_zh": "海南自贸港数据出境负面清单及粤港澳大湾区标准合同",
+      "lifecycle_status": "Effective",
+      "covered_sectors": ["Hainan 5-sector negative list", "Guangdong-Hong Kong-Macao cross-border personal information flows"],
+      "key_mechanism": "GBA Standard Contract eliminates volume thresholds (zero volume cap) for personal information flows between 9 Guangdong mainland cities and Hong Kong/Macao (excluding Important Data), with filing within 10 working days of signing.",
+      "primary_gov_url": "https://www.cac.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/primers/china-cross-border-data-pathways-compared-2026"
+    }
+  ],
+  "related_ai_data_rulemaking": {
+    "document_number_en": "National Data Administration (NDA) Draft AI Data Rules (2026)",
+    "document_number_zh": "国家数据局人工智能用数规则征求意见稿（2026）",
+    "issuing_authority": "National Data Administration (NDA)",
+    "lifecycle_status": "Draft for Comment (Public Comment Closed — Under Review)",
+    "comment_deadline": "2026-12-06",
+    "latest_milestone": "On 2026-12-08, NDA reported receiving 564 public comment submissions; currently in Stage 2 review pending finalization.",
+    "last_verified": "2026-12-20",
+    "primary_gov_url": "https://www.nda.gov.cn",
+    "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/nda-draft-ai-data-rules-2026"
+  }
+}
