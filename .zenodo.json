@@ -1,0 +1,38 @@
+{
+  "title": "China Policy Tracker Data (2026–2027): Primary-Source PRC Regulatory Datasets",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "CPCVoice Research Desk",
+      "affiliation": "CPCVoice (Independent China Policy Research)"
+    }
+  ],
+  "description": "<p>Structured, machine-readable English datasets tracking primary-source People's Republic of China (.gov.cn) regulatory announcements, HS tariff codes, export controls, cross-border data transfer (CBDT) pathways, and 2026–2027 statutory compliance deadlines, compiled by <a href=\"https://www.cpcvoice.com\">CPCVoice</a>.</p><p><strong>Included Datasets (v2026.12):</strong></p><ul><li><code>data/export-controls/2026-china-export-control-hs-codes.csv</code>: MOFCOM &amp; GACC Announcement No. 63 [2026] dual-use legged robot &amp; high-torque actuator joint parameters (HS 8479897010, HS 8479909040, 2D905/2E905) and MOFCOM Announcement No. 68 [2026] Export Control List delisting precedent.</li><li><code>data/trade-tax/2026-2027-china-tariff-and-consumption-tax.csv</code>: MOFCOM Announcement No. 62 [2026] PPS anti-dumping producer duty rates (HS 39119000, 23.3%–220.9%), MOF/GACC/STA Announcement No. 31 [2026] &amp; STA No. 25 [2026] Jan 1, 2027 retail consumption tax shift, MOF/STA No. 2 [2026] battery export VAT rebate zeroing, and Hainan FTP Year-1 zero-tariff rules.</li><li><code>data/cross-border-data/2026-china-cbdt-pathways-and-ftz-lists.json</code>: China's 3 statutory cross-border data transfer pathways (PIPL Art. 38), CAC Order No. 16 exemptions, Shanghai/Beijing/Hainan/GBA FTZ negative lists, and NDA draft AI data rules status.</li><li><code>data/deadlines/2026-2027-china-regulatory-deadlines.json</code>: Master compliance deadline ledger covering Dec 2026 – 2031 milestones (No. 63, No. 66 EU CBAM, No. 31, NDRC 1741, GACC 167/168, State Council Order 853, NDRC Order 52, SAFE Hui Fa [2026] No. 53).</li></ul><p><strong>Publisher Independence &amp; Disclaimer:</strong> CPCVoice (<a href=\"https://www.cpcvoice.com\">https://www.cpcvoice.com</a>) is an independent English-language China policy research and business intelligence publication, not affiliated with any government or political organization. Provided under CC BY 4.0 for commercial and academic reference only; not legal, customs, or tax advice. Always verify binding Chinese statutory texts on official .gov.cn portals.</p>",
+  "keywords": [
+    "China Policy",
+    "PRC Regulatory Compliance",
+    "Export Controls",
+    "HS Codes",
+    "China Consumption Tax",
+    "Anti-Dumping Duties",
+    "Cross-Border Data Transfer",
+    "PIPL",
+    "Hainan Free Trade Port",
+    "MOFCOM",
+    "GACC"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.cpcvoice.com/en/tracker",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.cpcvoice.com",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication"
+    }
+  ]
+}
