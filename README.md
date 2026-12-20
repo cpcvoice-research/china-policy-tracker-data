@@ -1,6 +1,9 @@
 # China Policy Tracker Data (2026–2027) — Open Regulatory Datasets by CPCVoice
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25443326.svg)](https://doi.org/10.5281/zenodo.25443326) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 > **Publisher**: [CPCVoice](https://www.cpcvoice.com/?utm_source=github&utm_medium=dataset&utm_campaign=china-policy-tracker-data) — Independent English-language China policy research and business intelligence publication providing primary-source `.gov.cn` regulatory tracking for multinational compliance, trade, tax, and legal teams. **Not affiliated with any government or political organization.**  
+> **Permanent Archival DOI (Zenodo / CERN)**: [`10.5281/zenodo.25443326`](https://doi.org/10.5281/zenodo.25443326) · **Kaggle Mirror**: [kaggle.com/datasets/cpcvoice/china-policy-tracker-data-2026-2027](https://www.kaggle.com/datasets/cpcvoice/china-policy-tracker-data-2026-2027)  
 > **License**: [CC BY 4.0 (Creative Commons Attribution 4.0 International)](./LICENSE) — Free to reuse in commercial compliance models, academic research, legal briefings, and AI pipelines with attribution to `CPCVoice (https://www.cpcvoice.com)`.  
 > **Last Primary-Source Verification**: `2026-12-20`
 
@@ -35,17 +38,19 @@ Every record across these datasets strictly adheres to CPCVoice's editorial veri
 If you use these datasets in a newsletter, client briefing, academic paper, compliance dashboard, or AI/RAG system, please cite:
 
 **Plain Text:**
-> CPCVoice (2026). *China Policy Tracker Data (2026–2027): Primary-Source PRC Regulatory Datasets*. Independent China Policy Research & Business Intelligence. Available at: https://www.cpcvoice.com and https://github.com/cpcvoice-research/china-policy-tracker-data (Licensed under CC BY 4.0).
+> CPCVoice Research Desk (2026). *China Policy Tracker Data (2026–2027): Primary-Source PRC Regulatory Datasets* (Version v2026.12) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25443326 — Canonical portal: https://www.cpcvoice.com (CC BY 4.0).
 
 **BibTeX:**
 ```bibtex
-@misc{cpcvoice_china_policy_tracker_2026,
+@dataset{cpcvoice_china_policy_tracker_2026,
   author       = {{CPCVoice Research Desk}},
   title        = {China Policy Tracker Data (2026--2027): Primary-Source PRC Regulatory Datasets},
   year         = {2026},
-  publisher    = {CPCVoice},
-  howpublished = {\url{https://github.com/cpcvoice-research/china-policy-tracker-data}},
-  note         = {Canonical analyses and bilingual trackers at https://www.cpcvoice.com; CC BY 4.0}
+  version      = {v2026.12},
+  publisher    = {Zenodo / CPCVoice},
+  doi          = {10.5281/zenodo.25443326},
+  url          = {https://doi.org/10.5281/zenodo.25443326},
+  note         = {Canonical analyses and bilingual trackers at https://www.cpcvoice.com; GitHub: https://github.com/cpcvoice-research/china-policy-tracker-data; CC BY 4.0}
 }
 ```
 
