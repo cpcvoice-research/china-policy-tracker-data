@@ -3,7 +3,7 @@
     "title": "China Regulatory Compliance Deadlines & Effective Dates Master Ledger (2026–2027)",
     "publisher": "CPCVoice (Independent China Policy Research & Business Intelligence — Not Affiliated with Any Government)",
     "license": "CC BY 4.0",
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "canonical_tracker_hub": "https://www.cpcvoice.com/en/tracker",
     "disclaimer": "Unofficial English regulatory tracking for multinational compliance reference. Always verify binding dates and annexes on official .gov.cn portals."
   },
@@ -153,13 +153,13 @@
       "document_number_zh": "汇发〔2026〕53号（关于进一步优化跨境投融资便利化政策有关事宜的通知）",
       "issuing_authority": ["SAFE"],
       "topic": "economy-trade",
-      "hs_codes_or_thresholds": "11 capital-account easing measures: USD 500k/mo direct FX settlement; USD 200k/mo ODI petty cash (<=10% quota); USD 10M-20M tech external debt; 0.5 risk factor for intercompany & green debt",
+      "hs_codes_or_thresholds": "11 capital-account easing measures: USD 500k/mo direct FX settlement; USD 200k/mo ODI petty cash (<=10% quota); up to USD 5M (<=20% quota) advance ODI remittance; USD 10M-20M tech external debt; 0.5 risk factor for intercompany & green debt; cross-border RMB parity across all 11 measures",
       "summary_en": "Expands cross-border investment, FX settlement, and external borrowing facilitation for WFOEs, tech manufacturers, and regional treasury centers nationwide.",
       "issued_date": "2026-12-14",
-      "last_verified": "2026-12-20",
-      "primary_gov_url": "https://www.safe.gov.cn",
-      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-7-dec-2026",
-      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/pboc-safe-cash-pooling-yinfa-2026-163"
+      "last_verified": "2026-12-21",
+      "primary_gov_url": "https://www.safe.gov.cn/safe/2026/1214/28237.html",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/safe-huifa-53-cross-border-fx-facilitation-2027",
+      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/safe-huifa-53-2026-cross-border-fx-facilitation"
     },
     {
       "id": "mof-31-jewelry-transition",
