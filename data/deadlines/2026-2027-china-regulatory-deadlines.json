@@ -3,7 +3,7 @@
     "title": "China Regulatory Compliance Deadlines & Effective Dates Master Ledger (2026–2027)",
     "publisher": "CPCVoice (Independent China Policy Research & Business Intelligence — Not Affiliated with Any Government)",
     "license": "CC BY 4.0",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-23",
     "canonical_tracker_hub": "https://www.cpcvoice.com/en/tracker",
     "disclaimer": "Unofficial English regulatory tracking for multinational compliance reference. Always verify binding dates and annexes on official .gov.cn portals."
   },
@@ -75,6 +75,23 @@
       "primary_gov_url": "https://www.ndrc.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ndrc-1741-retail-electricity-rules-2027",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ndrc-nea-1741-2026-retail-electricity-measures"
+    },
+    {
+      "id": "ndrc-nea-1770-2026",
+      "effective_or_deadline_date": "2027-01-01",
+      "milestone_type": "Effective Date",
+      "lifecycle_status": "Issued (Pending Effective)",
+      "document_number_en": "NDRC & NEA Circular Fa Gai Neng Yuan [2026] No. 1770",
+      "document_number_zh": "发改能源〔2026〕1770号（关于核发核电零碳电力证书的通知）",
+      "issuing_authority": ["NDRC", "NEA"],
+      "topic": "green-energy",
+      "hs_codes_or_thresholds": "1 certificate = 1,000 kWh (1 MWh) nuclear output (grid-connected & self-consumed); 2-year validity; monthly unit issuance by 22nd; non-tradable at launch; independently managed & separately accounted from renewable GECs; 6.5 g CO2e/kWh official nuclear footprint factor; companion NEA emblem call closes 2027-01-15",
+      "summary_en": "Establishes China's first dedicated national environmental-attribute credential for nuclear power starting January 1, 2027 to substantiate non-fossil electricity consumption claims and product carbon footprints while keeping nuclear certificates non-tradable and separate from renewable GECs.",
+      "issued_date": "2026-12-17",
+      "last_verified": "2026-12-23",
+      "primary_gov_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261217_1410678.html",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ndrc-nea-1770-nuclear-zero-carbon-certificates-2027",
+      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ndrc-nea-1770-2026-nuclear-zero-carbon-certificates"
     },
     {
       "id": "gacc-167-168-2026",
