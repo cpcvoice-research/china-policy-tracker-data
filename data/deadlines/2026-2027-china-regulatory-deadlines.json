@@ -3,7 +3,7 @@
     "title": "China Regulatory Compliance Deadlines & Effective Dates Master Ledger (2026–2027)",
     "publisher": "CPCVoice (Independent China Policy Research & Business Intelligence — Not Affiliated with Any Government)",
     "license": "CC BY 4.0",
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-24",
     "canonical_tracker_hub": "https://www.cpcvoice.com/en/tracker",
     "disclaimer": "Unofficial English regulatory tracking for multinational compliance reference. Always verify binding dates and annexes on official .gov.cn portals."
   },
@@ -88,7 +88,7 @@
       "hs_codes_or_thresholds": "1 certificate = 1,000 kWh (1 MWh) nuclear output (grid-connected & self-consumed); 2-year validity; monthly unit issuance by 22nd; non-tradable at launch; independently managed & separately accounted from renewable GECs; 6.5 g CO2e/kWh official nuclear footprint factor; companion NEA emblem call closes 2027-01-15",
       "summary_en": "Establishes China's first dedicated national environmental-attribute credential for nuclear power starting January 1, 2027 to substantiate non-fossil electricity consumption claims and product carbon footprints while keeping nuclear certificates non-tradable and separate from renewable GECs.",
       "issued_date": "2026-12-17",
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-24",
       "primary_gov_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261217_1410678.html",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ndrc-nea-1770-nuclear-zero-carbon-certificates-2027",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ndrc-nea-1770-2026-nuclear-zero-carbon-certificates"
@@ -228,6 +228,57 @@
       "primary_gov_url": "https://www.ndrc.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ndrc-1741-retail-electricity-rules-2027",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ndrc-order-42-2026-renewable-quotas"
+    },
+    {
+      "id": "nda-data-infra-action-plan-2026",
+      "effective_or_deadline_date": "2026-12-26",
+      "milestone_type": "Public Consultation Cutoff",
+      "lifecycle_status": "Draft for Comment",
+      "document_number_en": "NDA Draft National Data Infrastructure Construction Action Plan",
+      "document_number_zh": "国家数据基础设施建设行动计划（公开征求意见稿）",
+      "issuing_authority": ["NDA"],
+      "topic": "digital-data",
+      "hs_codes_or_thresholds": "Two-phase roadmap (2028 foundation / 2030 upgrade); 3+6+N architecture; 5 actions / 20 tasks covering vector DBs, AI-ready datasets, agent runtimes & cross-border flow capabilities; feedback via jichusheshichu@nda.gov.cn",
+      "summary_en": "Opens a 7-day public comment window (Dec 20–26, 2026) on China's 2028–2030 national data infrastructure execution plan.",
+      "issued_date": "2026-12-20",
+      "last_verified": "2026-12-24",
+      "primary_gov_url": "https://www.nda.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-8-dec-2026",
+      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/special-reports/china-cross-border-data-compliance-2026"
+    },
+    {
+      "id": "pingtan-cai-guan-shui-35-2026",
+      "effective_or_deadline_date": "2027-01-01",
+      "milestone_type": "Effective Date",
+      "lifecycle_status": "Issued (Pending Effective)",
+      "document_number_en": "MOF, GACC & STA Cai Guan Shui [2026] No. 35",
+      "document_number_zh": "财关税〔2026〕35号（关于平潭综合实验区货物进出口税收政策的通知）",
+      "issuing_authority": ["MOF", "GACC", "STA"],
+      "topic": "regions-ftzs",
+      "hs_codes_or_thresholds": "First-line open / second-line controlled import-export tax regime for Pingtan main island; narrowed non-exempt list; non-bonded negative list abolished; mainland production inputs eligible for VAT/consumption-tax rebate; repeals Cai Guan Shui [2013] No. 62",
+      "summary_en": "Replaces 2013 Pingtan import tax rules with a Hainan-modeled two-tier customs tax framework effective Jan 1, 2027.",
+      "issued_date": "2026-11-30",
+      "last_verified": "2026-12-24",
+      "primary_gov_url": "https://www.mof.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-8-dec-2026",
+      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/analysis/hainan-ftp-customs-closure-zero-tariff-regime"
+    },
+    {
+      "id": "mofcom-69-2026-epdm",
+      "effective_or_deadline_date": "2031-12-19",
+      "milestone_type": "5-Year Anti-Dumping Expiry",
+      "lifecycle_status": "Effective",
+      "document_number_en": "MOFCOM Announcement No. 69 [2026]",
+      "document_number_zh": "商务部公告2026年第69号",
+      "issuing_authority": ["MOFCOM", "GACC"],
+      "topic": "economy-trade",
+      "hs_codes_or_thresholds": "HS 40027010 / 40027090 (EPDM rubber): US 214.9%-222.0%, South Korea 12.5%-24.5%, EU 14.7%-31.7% (Dec 20, 2026 – Dec 19, 2031); UK excluded (duties lapsed Dec 20, 2025)",
+      "summary_en": "Extends anti-dumping duties on imported EPDM rubber from the US, South Korea, and the EU for five years while excluding UK-origin imports.",
+      "issued_date": "2026-12-19",
+      "last_verified": "2026-12-24",
+      "primary_gov_url": "https://www.mofcom.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-8-dec-2026",
+      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/analysis/mofcom-announcement-62-pps-antidumping-2026"
     }
   ]
 }
