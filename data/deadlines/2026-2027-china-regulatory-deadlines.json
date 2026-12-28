@@ -3,7 +3,7 @@
     "title": "China Regulatory Compliance Deadlines & Effective Dates Master Ledger (2026–2027)",
     "publisher": "CPCVoice (Independent China Policy Research & Business Intelligence — Not Affiliated with Any Government)",
     "license": "CC BY 4.0",
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-28",
     "canonical_tracker_hub": "https://www.cpcvoice.com/en/tracker",
     "disclaimer": "Unofficial English regulatory tracking for multinational compliance reference. Always verify binding dates and annexes on official .gov.cn portals."
   },
@@ -15,7 +15,10 @@
       "lifecycle_status": "Issued (Pending Effective)",
       "document_number_en": "MOFCOM & GACC Announcement No. 63 [2026]",
       "document_number_zh": "商务部、海关总署公告2026年第63号",
-      "issuing_authority": ["MOFCOM", "GACC"],
+      "issuing_authority": [
+        "MOFCOM",
+        "GACC"
+      ],
       "topic": "tech-industries",
       "hs_codes_or_thresholds": "HS 8479897010 (legged/wheeled robots >=80kg, -30C/55C, satcom); HS 8479909040 (joints >200 N·m & >100 N·m/kg); 2D905/2E905 software & AI tech for ALL legged types",
       "summary_en": "Dual-use export licensing begins for qualifying heavy-duty legged/wheeled robots, high-torque integrated joints, and all legged-robot OS/simulation/embodied-AI software and technologies.",
@@ -32,7 +35,9 @@
       "lifecycle_status": "Draft for Comment",
       "document_number_en": "MOFCOM Announcement No. 66 [2026]",
       "document_number_zh": "商务部公告2026年第66号",
-      "issuing_authority": ["MOFCOM (Trade Remedy and Investigation Bureau)"],
+      "issuing_authority": [
+        "MOFCOM (Trade Remedy and Investigation Bureau)"
+      ],
       "topic": "economy-trade",
       "hs_codes_or_thresholds": "5 structured inquiry pillars on EU CBAM and proposed downstream product expansion; confidential filing available via etrb.mofcom.gov.cn or myjjjblc@mofcom.gov.cn",
       "summary_en": "Final deadline for China-based exporters (including WFOEs and JVs) to submit evidence on EU CBAM trade barriers, cost impacts, and downstream expansion.",
@@ -49,7 +54,11 @@
       "lifecycle_status": "Issued (Pending Effective)",
       "document_number_en": "MOF, GACC & STA Announcement No. 31 [2026] & STA Announcement No. 25 [2026]",
       "document_number_zh": "财政部 海关总署 税务总局公告2026年第31号；税务总局公告2026年第25号",
-      "issuing_authority": ["MOF", "GACC", "STA"],
+      "issuing_authority": [
+        "MOF",
+        "GACC",
+        "STA"
+      ],
       "topic": "foreign-business",
       "hs_codes_or_thresholds": "Cars/EVs >=RMB 900,000 (+10% retail surtax); yachts >5m (10%/15%); jewelry 5% (synthetic gems 0%); Annex 2 (216 lines) & Annex 3 (11 CBEC 8-digit HS lines)",
       "summary_en": "Consumption tax for cars, motorcycles, yachts, and precious jewelry shifts from production/import to retail point of sale; strict inventory separation required for pre-Jan 1 vs. post-Jan 1 stock.",
@@ -66,7 +75,11 @@
       "lifecycle_status": "Issued (Pending Effective)",
       "document_number_en": "NDRC, NEA & SAMR Document Fa Gai Neng Yuan Gui [2026] No. 1741",
       "document_number_zh": "发改能源规〔2026〕1741号（修订版《售电公司管理办法》）",
-      "issuing_authority": ["NDRC", "NEA", "SAMR"],
+      "issuing_authority": [
+        "NDRC",
+        "NEA",
+        "SAMR"
+      ],
       "topic": "green-energy",
       "hs_codes_or_thresholds": ">=RMB 20M capital; >=10 specialists; RMB 2M guarantee floor with daily mark-to-market; paid third-party brokering banned; 5-year term (2027-01-01 to 2031-12-31)",
       "summary_en": "Overhauls China's retail electricity company rules, banning paid intermediary brokering, separating grid affiliates, and tightening bank-guarantee collateral standards for factory PPAs.",
@@ -83,7 +96,10 @@
       "lifecycle_status": "Issued (Pending Effective)",
       "document_number_en": "NDRC & NEA Circular Fa Gai Neng Yuan [2026] No. 1770",
       "document_number_zh": "发改能源〔2026〕1770号（关于核发核电零碳电力证书的通知）",
-      "issuing_authority": ["NDRC", "NEA"],
+      "issuing_authority": [
+        "NDRC",
+        "NEA"
+      ],
       "topic": "green-energy",
       "hs_codes_or_thresholds": "1 certificate = 1,000 kWh (1 MWh) nuclear output (grid-connected & self-consumed); 2-year validity; monthly unit issuance by 22nd; non-tradable at launch; independently managed & separately accounted from renewable GECs; 6.5 g CO2e/kWh official nuclear footprint factor; companion NEA emblem call closes 2027-01-15",
       "summary_en": "Establishes China's first dedicated national environmental-attribute credential for nuclear power starting January 1, 2027 to substantiate non-fossil electricity consumption claims and product carbon footprints while keeping nuclear certificates non-tradable and separate from renewable GECs.",
@@ -100,7 +116,9 @@
       "lifecycle_status": "Issued (Pending Effective)",
       "document_number_en": "GACC Announcements No. 167 & 168 [2026]",
       "document_number_zh": "海关总署公告2026年第167、168号",
-      "issuing_authority": ["GACC"],
+      "issuing_authority": [
+        "GACC"
+      ],
       "topic": "economy-trade",
       "hs_codes_or_thresholds": "Mandatory 6-point customs broker reasonable due-diligence verification and updated AEO credit administration rules",
       "summary_en": "Enforces pre-filing reasonable review obligations for customs brokers and updated AEO credit rules across PRC ports, directly impacting anti-dumping and regulated imports.",
@@ -117,7 +135,10 @@
       "lifecycle_status": "Issued (Pending Effective)",
       "document_number_en": "MOF & STA Announcement No. 2 [2026]",
       "document_number_zh": "财政部 税务总局公告2026年第2号",
-      "issuing_authority": ["MOF", "STA"],
+      "issuing_authority": [
+        "MOF",
+        "STA"
+      ],
       "topic": "green-energy",
       "hs_codes_or_thresholds": "Battery export VAT rebate cut to 0% (following solar PV elimination in April 2026)",
       "summary_en": "Eliminates export VAT rebates for PRC battery exports effective January 1, 2027, reshaping FOB pricing for global EV and energy-storage buyers.",
@@ -134,7 +155,9 @@
       "lifecycle_status": "Issued (Pending Effective)",
       "document_number_en": "State Council Order No. 853",
       "document_number_zh": "国务院令第853号（《生产安全事故隐患排查治理条例》）",
-      "issuing_authority": ["State Council"],
+      "issuing_authority": [
+        "State Council"
+      ],
       "topic": "policy-governance",
       "hs_codes_or_thresholds": "6 chapters, 60 articles: mandatory closed-loop hazard rectification ledgers, contractor safety vetting, internal whistleblower rewards, administrative-criminal linkage",
       "summary_en": "Codifies nationwide industrial safety hazard governance across all China manufacturing, logistics, and operating entities, including WFOEs and joint ventures.",
@@ -151,7 +174,11 @@
       "lifecycle_status": "Issued (Pending Effective)",
       "document_number_en": "NDRC Order No. 52 & MOF/MOHRSS Order No. 117",
       "document_number_zh": "国家发改委令第52号；财政部 人社部令第117号",
-      "issuing_authority": ["NDRC", "MOF", "MOHRSS"],
+      "issuing_authority": [
+        "NDRC",
+        "MOF",
+        "MOHRSS"
+      ],
       "topic": "green-energy",
       "hs_codes_or_thresholds": "Fair & open power grid access for renewables/storage (Order 52); NSSF domestic allocation expanded to REITs, ETFs, CDRs & hedging derivatives (Order 117, 59 articles)",
       "summary_en": "Strengthens fair power-grid interconnection parity alongside retail power reforms, while modernizing National Social Security Fund domestic investment rules.",
@@ -168,7 +195,9 @@
       "lifecycle_status": "Issued (Pending Effective)",
       "document_number_en": "SAFE Circular Hui Fa [2026] No. 53",
       "document_number_zh": "汇发〔2026〕53号（关于进一步优化跨境投融资便利化政策有关事宜的通知）",
-      "issuing_authority": ["SAFE"],
+      "issuing_authority": [
+        "SAFE"
+      ],
       "topic": "economy-trade",
       "hs_codes_or_thresholds": "11 capital-account easing measures: USD 500k/mo direct FX settlement; USD 200k/mo ODI petty cash (<=10% quota); up to USD 5M (<=20% quota) advance ODI remittance; USD 10M-20M tech external debt; 0.5 risk factor for intercompany & green debt; cross-border RMB parity across all 11 measures",
       "summary_en": "Expands cross-border investment, FX settlement, and external borrowing facilitation for WFOEs, tech manufacturers, and regional treasury centers nationwide.",
@@ -185,7 +214,11 @@
       "lifecycle_status": "Issued (Pending Effective)",
       "document_number_en": "MOF, GACC & STA Announcement No. 31 [2026] (Jewelry Transition)",
       "document_number_zh": "财政部 海关总署 税务总局公告2026年第31号（珠宝首饰过渡期截止）",
-      "issuing_authority": ["MOF", "GACC", "STA"],
+      "issuing_authority": [
+        "MOF",
+        "GACC",
+        "STA"
+      ],
       "topic": "foreign-business",
       "hs_codes_or_thresholds": "Transitional cutoff for legacy jewelry inventory reporting & retail tax alignment under Announcement No. 31 [2026]",
       "summary_en": "Hard transitional deadline for jewelry retailers and importers reconciling pre-2027 stock under the unified 5% retail consumption tax regime.",
@@ -202,7 +235,10 @@
       "lifecycle_status": "Effective",
       "document_number_en": "MOFCOM Announcement No. 62 [2026]",
       "document_number_zh": "商务部公告2026年第62号",
-      "issuing_authority": ["MOFCOM", "GACC"],
+      "issuing_authority": [
+        "MOFCOM",
+        "GACC"
+      ],
       "topic": "tech-industries",
       "hs_codes_or_thresholds": "HS 39119000 (PPS only): 23.3%-220.9% duties on Japan, US, South Korea, Malaysia through Nov 30, 2031; corporate name-succession compliance required",
       "summary_en": "Extends anti-dumping duties on imported polyphenylene sulfide (PPS) for five years from Dec 1, 2026 to Nov 30, 2031.",
@@ -219,7 +255,10 @@
       "lifecycle_status": "Effective",
       "document_number_en": "NDRC Order No. 42 [2026]",
       "document_number_zh": "国家发改委第42号令（可再生能源电力消纳与绿证配额）",
-      "issuing_authority": ["NDRC", "NEA"],
+      "issuing_authority": [
+        "NDRC",
+        "NEA"
+      ],
       "topic": "green-energy",
       "hs_codes_or_thresholds": "Mandatory renewable electricity consumption weights & Green Electricity Certificate (GEC) procurement for energy-intensive sectors",
       "summary_en": "Mandates expanding renewable electricity consumption shares and GEC procurement for industrial facilities in China across 2026–2027.",
@@ -236,7 +275,9 @@
       "lifecycle_status": "Draft for Comment",
       "document_number_en": "NDA Draft National Data Infrastructure Construction Action Plan",
       "document_number_zh": "国家数据基础设施建设行动计划（公开征求意见稿）",
-      "issuing_authority": ["NDA"],
+      "issuing_authority": [
+        "NDA"
+      ],
       "topic": "digital-data",
       "hs_codes_or_thresholds": "Two-phase roadmap (2028 foundation / 2030 upgrade); 3+6+N architecture; 5 actions / 20 tasks covering vector DBs, AI-ready datasets, agent runtimes & cross-border flow capabilities; feedback via jichusheshichu@nda.gov.cn",
       "summary_en": "Opens a 7-day public comment window (Dec 20–26, 2026) on China's 2028–2030 national data infrastructure execution plan.",
@@ -253,7 +294,11 @@
       "lifecycle_status": "Issued (Pending Effective)",
       "document_number_en": "MOF, GACC & STA Cai Guan Shui [2026] No. 35",
       "document_number_zh": "财关税〔2026〕35号（关于平潭综合实验区货物进出口税收政策的通知）",
-      "issuing_authority": ["MOF", "GACC", "STA"],
+      "issuing_authority": [
+        "MOF",
+        "GACC",
+        "STA"
+      ],
       "topic": "regions-ftzs",
       "hs_codes_or_thresholds": "First-line open / second-line controlled import-export tax regime for Pingtan main island; narrowed non-exempt list; non-bonded negative list abolished; mainland production inputs eligible for VAT/consumption-tax rebate; repeals Cai Guan Shui [2013] No. 62",
       "summary_en": "Replaces 2013 Pingtan import tax rules with a Hainan-modeled two-tier customs tax framework effective Jan 1, 2027.",
@@ -270,13 +315,16 @@
       "lifecycle_status": "Effective",
       "document_number_en": "MOFCOM Announcement No. 69 [2026]",
       "document_number_zh": "商务部公告2026年第69号",
-      "issuing_authority": ["MOFCOM", "GACC"],
+      "issuing_authority": [
+        "MOFCOM",
+        "GACC"
+      ],
       "topic": "economy-trade",
       "hs_codes_or_thresholds": "HS 40027010 / 40027090 (EPDM rubber): US 214.9%-222.0%, South Korea 12.5%-24.5%, EU 14.7%-31.7% (Dec 20, 2026 – Dec 19, 2031); UK excluded (duties lapsed Dec 20, 2025)",
       "summary_en": "Extends anti-dumping duties on imported EPDM rubber from the US, South Korea, and the EU for five years while excluding UK-origin imports.",
       "issued_date": "2026-12-19",
-      "last_verified": "2026-12-24",
-      "primary_gov_url": "https://www.mofcom.gov.cn",
+      "last_verified": "2026-12-28",
+      "primary_gov_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_b5970796634446bfae47dabca3c466dd.html",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-8-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/analysis/mofcom-announcement-62-pps-antidumping-2026"
     }
