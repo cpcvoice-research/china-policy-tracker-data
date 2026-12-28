@@ -6,7 +6,7 @@
 > **Permanent Archival DOI (Zenodo / CERN)**: [`10.5281/zenodo.25443326`](https://doi.org/10.5281/zenodo.25443326)  
 > **Mirrors**: [GitHub](https://github.com/cpcvoice-research/china-policy-tracker-data) · [Zenodo / CERN](https://zenodo.org/records/25443326) · [Kaggle](https://www.kaggle.com/datasets/cpcvoice/china-policy-tracker-data-2026-2027) · [Hugging Face](https://huggingface.co/datasets/cpcvoice/china-policy-tracker-data)  
 > **License**: [CC BY 4.0 (Creative Commons Attribution 4.0 International)](./LICENSE) — Free to reuse in commercial compliance models, academic research, legal briefings, and AI pipelines with attribution to `CPCVoice (https://www.cpcvoice.com)`.  
-> **Last Primary-Source Verification**: `2026-12-24`
+> **Last Primary-Source Verification**: `2026-12-28`
 
 ---
 
