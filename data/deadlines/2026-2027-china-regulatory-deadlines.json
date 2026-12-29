@@ -3,7 +3,7 @@
     "title": "China Regulatory Compliance Deadlines & Effective Dates Master Ledger (2026–2027)",
     "publisher": "CPCVoice (Independent China Policy Research & Business Intelligence — Not Affiliated with Any Government)",
     "license": "CC BY 4.0",
-    "last_verified": "2026-12-28",
+    "last_verified": "2026-12-29",
     "canonical_tracker_hub": "https://www.cpcvoice.com/en/tracker",
     "disclaimer": "Unofficial English regulatory tracking for multinational compliance reference. Always verify binding dates and annexes on official .gov.cn portals."
   },
@@ -12,7 +12,7 @@
       "id": "mofcom-gacc-63-2026",
       "effective_or_deadline_date": "2026-12-29",
       "milestone_type": "Effective Date",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "MOFCOM & GACC Announcement No. 63 [2026]",
       "document_number_zh": "商务部、海关总署公告2026年第63号",
       "issuing_authority": [
@@ -20,11 +20,11 @@
         "GACC"
       ],
       "topic": "tech-industries",
-      "hs_codes_or_thresholds": "HS 8479897010 (legged/wheeled robots >=80kg, -30C/55C, satcom); HS 8479909040 (joints >200 N·m & >100 N·m/kg); 2D905/2E905 software & AI tech for ALL legged types",
-      "summary_en": "Dual-use export licensing begins for qualifying heavy-duty legged/wheeled robots, high-torque integrated joints, and all legged-robot OS/simulation/embodied-AI software and technologies.",
+      "hs_codes_or_thresholds": "HS 8479897010 (legged/wheeled robots >=80kg, -30C/55C, satcom); HS 8479909040 (joints >200 N·m & >100 N·m/kg); 2D905/2E905.a-j (10 domains, basic-research carve-out for 2E905.f) for ALL legged types; mandatory customs remarks box declaration",
+      "summary_en": "Effective Dec 29, 2026: dual-use export licensing active for qualifying heavy-duty legged/wheeled robots, high-torque joints, and all legged-robot software/embodied-AI tech (2E905.a-j), with mandatory customs remarks declarations.",
       "issued_date": "2026-11-30",
-      "last_verified": "2026-12-20",
-      "primary_gov_url": "https://www.mofcom.gov.cn",
+      "last_verified": "2026-12-29",
+      "primary_gov_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/mofcom-gacc-63-legged-robots-export-control-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/mofcom-gacc-announcement-63-2026-legged-robots-export-control"
     },
@@ -271,18 +271,18 @@
     {
       "id": "nda-data-infra-action-plan-2026",
       "effective_or_deadline_date": "2026-12-26",
-      "milestone_type": "Public Consultation Cutoff",
+      "milestone_type": "Public Consultation Cutoff (Closed)",
       "lifecycle_status": "Draft for Comment",
       "document_number_en": "NDA Draft National Data Infrastructure Construction Action Plan",
-      "document_number_zh": "国家数据基础设施建设行动计划（公开征求意见稿）",
+      "document_number_zh": "国家数据基础设施建设行动计划（公开征求意见已截止）",
       "issuing_authority": [
         "NDA"
       ],
       "topic": "digital-data",
-      "hs_codes_or_thresholds": "Two-phase roadmap (2028 foundation / 2030 upgrade); 3+6+N architecture; 5 actions / 20 tasks covering vector DBs, AI-ready datasets, agent runtimes & cross-border flow capabilities; feedback via jichusheshichu@nda.gov.cn",
-      "summary_en": "Opens a 7-day public comment window (Dec 20–26, 2026) on China's 2028–2030 national data infrastructure execution plan.",
+      "hs_codes_or_thresholds": "Consultation closed Dec 26, 2026; awaiting finalization. Two-phase roadmap (2028 foundation / 2030 upgrade); 3+6+N architecture; 5 actions / 20 tasks",
+      "summary_en": "Public comment window (Dec 20–26, 2026) closed on China's 2028–2030 national data infrastructure execution plan; awaiting agency revision and final release.",
       "issued_date": "2026-12-20",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-29",
       "primary_gov_url": "https://www.nda.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-8-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/special-reports/china-cross-border-data-compliance-2026"
@@ -327,6 +327,27 @@
       "primary_gov_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_b5970796634446bfae47dabca3c466dd.html",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-8-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/analysis/mofcom-announcement-62-pps-antidumping-2026"
+    },
+    {
+      "id": "ctc-7-2026-2027-tariff-plan",
+      "effective_or_deadline_date": "2027-01-01",
+      "milestone_type": "Effective Date",
+      "lifecycle_status": "Issued (Pending Effective)",
+      "document_number_en": "CTC Announcement No. 7 [2026] & No. 8 [2026]",
+      "document_number_zh": "税委会公告2026年第7号、第8号（2027年关税调整方案与进出口税则）",
+      "issuing_authority": [
+        "State Council Customs Tariff Commission",
+        "MOF",
+        "GACC"
+      ],
+      "topic": "economy-trade",
+      "hs_codes_or_thresholds": "936 provisional import tariff lines (excl. TRQs); 8 TRQs; 107 export tariff lines (68 provisional); 8,982 national subheadings & 201 notes; new HS codes 8507.8010 (sodium-ion batteries), 2710.1221 (bio-naphtha), 8433.1110 (lawn robots), 6910.1011 (smart toilets); provisional relief cancelled for needle looms, LCD glass substrates & barium nitrate",
+      "summary_en": "Implements China's 2027 annual tariff book effective Jan 1, 2027, cutting duties on clean-tech, mineral, and healthcare inputs while creating 14 new/split 8-digit HS codes and updating LDC/Africa zero-tariff tracks.",
+      "issued_date": "2026-12-28",
+      "last_verified": "2026-12-29",
+      "primary_gov_url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ctc-announcement-7-2027-tariff-adjustment-plan",
+      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ctc-announcement-7-2026-2027-tariff-adjustment-plan"
     }
   ]
 }
