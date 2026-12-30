@@ -3,7 +3,7 @@
     "title": "China Regulatory Compliance Deadlines & Effective Dates Master Ledger (2026–2027)",
     "publisher": "CPCVoice (Independent China Policy Research & Business Intelligence — Not Affiliated with Any Government)",
     "license": "CC BY 4.0",
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-30",
     "canonical_tracker_hub": "https://www.cpcvoice.com/en/tracker",
     "disclaimer": "Unofficial English regulatory tracking for multinational compliance reference. Always verify binding dates and annexes on official .gov.cn portals."
   },
@@ -271,19 +271,19 @@
     {
       "id": "nda-data-infra-action-plan-2026",
       "effective_or_deadline_date": "2026-12-26",
-      "milestone_type": "Public Consultation Cutoff (Closed)",
+      "milestone_type": "Public Consultation Cutoff (Closed — 969 Comments Collected)",
       "lifecycle_status": "Draft for Comment",
       "document_number_en": "NDA Draft National Data Infrastructure Construction Action Plan",
-      "document_number_zh": "国家数据基础设施建设行动计划（公开征求意见已截止）",
+      "document_number_zh": "国家数据基础设施建设行动计划（公开征求意见已截止，共收969条意见）",
       "issuing_authority": [
         "NDA"
       ],
       "topic": "digital-data",
-      "hs_codes_or_thresholds": "Consultation closed Dec 26, 2026; awaiting finalization. Two-phase roadmap (2028 foundation / 2030 upgrade); 3+6+N architecture; 5 actions / 20 tasks",
-      "summary_en": "Public comment window (Dec 20–26, 2026) closed on China's 2028–2030 national data infrastructure execution plan; awaiting agency revision and final release.",
+      "hs_codes_or_thresholds": "Consultation closed Dec 26, 2026; on Dec 28 NDA announced 969 public comments collected across the Dec 20–26 window. Two-phase roadmap (2028 foundation / 2030 upgrade); 3+6+N architecture; 5 actions / 20 tasks",
+      "summary_en": "Public comment window (Dec 20–26, 2026) closed with 969 public comments collected on China's 2028–2030 national data infrastructure execution plan; awaiting agency revision and final release.",
       "issued_date": "2026-12-20",
-      "last_verified": "2026-12-29",
-      "primary_gov_url": "https://www.nda.gov.cn",
+      "last_verified": "2026-12-30",
+      "primary_gov_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1228/20261228170607737630293_pc.html",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-8-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/special-reports/china-cross-border-data-compliance-2026"
     },
@@ -348,6 +348,26 @@
       "primary_gov_url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ctc-announcement-7-2027-tariff-adjustment-plan",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ctc-announcement-7-2026-2027-tariff-adjustment-plan"
+    },
+    {
+      "id": "ndrc-mof-1897-2026",
+      "effective_or_deadline_date": "2027-01-01",
+      "milestone_type": "Effective Date (Program Ends 2027-12-31)",
+      "lifecycle_status": "Issued (Pending Effective)",
+      "document_number_en": "NDRC & MOF Circular Fa Gai Huan Zi [2026] No. 1897",
+      "document_number_zh": "发改环资〔2026〕1897号（2027年“两新”政策通知）",
+      "issuing_authority": [
+        "NDRC",
+        "MOF"
+      ],
+      "topic": "economy-trade",
+      "hs_codes_or_thresholds": "NEV cars/pickups only: 12% scrap (RMB 20k), 8% swap (15k), 6% direct-buy (13k); cleaning robots 15% (RMB 500); gas fittings 50%; Grade-1 stoves/toilets 15% (500); elder-care bath 30% (500); northern boilers 30% (1.8k) / 50% (3k); 9:1 split (85/90/95%); unused central funds clawed back 2027-12-31",
+      "summary_en": "Sets China's 2027 equipment-upgrade and consumer trade-in subsidies (Jan 1–Dec 31, 2027), shifting central auto funds exclusively to NEVs, adding household cleaning robots, dropping general appliances/3C, and reaffirming equal access for foreign-invested enterprises.",
+      "issued_date": "2026-12-29",
+      "last_verified": "2026-12-30",
+      "primary_gov_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ndrc-mof-1897-2027-equipment-upgrade-trade-in-policy",
+      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ndrc-mof-1897-2026-2027-equipment-upgrade-trade-in"
     }
   ]
 }
