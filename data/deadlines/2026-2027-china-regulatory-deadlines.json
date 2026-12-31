@@ -3,7 +3,7 @@
     "title": "China Regulatory Compliance Deadlines & Effective Dates Master Ledger (2026–2027)",
     "publisher": "CPCVoice (Independent China Policy Research & Business Intelligence — Not Affiliated with Any Government)",
     "license": "CC BY 4.0",
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "canonical_tracker_hub": "https://www.cpcvoice.com/en/tracker",
     "disclaimer": "Unofficial English regulatory tracking for multinational compliance reference. Always verify binding dates and annexes on official .gov.cn portals."
   },
@@ -368,6 +368,45 @@
       "primary_gov_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ndrc-mof-1897-2027-equipment-upgrade-trade-in-policy",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ndrc-mof-1897-2026-2027-equipment-upgrade-trade-in"
+    },
+    {
+      "id": "mof-sta-33-2026-deed-tax",
+      "effective_or_deadline_date": "2027-01-01",
+      "milestone_type": "Effective Date (Non-Retroactive)",
+      "lifecycle_status": "Issued (Pending Effective)",
+      "document_number_en": "MOF & STA Announcement No. 33 [2026]",
+      "document_number_zh": "财政部 税务总局公告2026年第33号（明确契税有关事项）",
+      "issuing_authority": [
+        "MOF",
+        "STA"
+      ],
+      "topic": "foreign-business",
+      "hs_codes_or_thresholds": "Excludes lawfully exempted urban infrastructure fees from land-grant deed tax base (90-day filing if revoked); includes mandatory in-kind facility handovers (construction + purchase cost or off-site fee, excl. owner-shared facilities); includes installment interest & late land-grant penalties (excl. delayed construction/completion penalties); allocated-to-equity land conversions taxed on capitalized state equity",
+      "summary_en": "Clarifies four PRC land-grant deed tax calculation rules effective Jan 1, 2027 (non-retroactive), impacting industrial-park, factory, and logistics land acquisitions.",
+      "issued_date": "2026-12-28",
+      "last_verified": "2026-12-31",
+      "primary_gov_url": "https://www.chinatax.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-9-dec-2026",
+      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/essentials/issue-9-dec-2026"
+    },
+    {
+      "id": "nia-10-2026-online-passports",
+      "effective_or_deadline_date": "2027-01-01",
+      "milestone_type": "Effective Date",
+      "lifecycle_status": "Issued (Pending Effective)",
+      "document_number_en": "NIA Announcement No. 10 [2026]",
+      "document_number_zh": "国家移民管理局公告2026年第10号（扩大出入境证件“全程网办”范围）",
+      "issuing_authority": [
+        "NIA"
+      ],
+      "topic": "regions-ftzs",
+      "hs_codes_or_thresholds": "Expands full online exit-entry processing by +52 cities (50 to 102 total) for eligible PRC citizens aged 16+; adds expired-document re-applications and simultaneous HK/Macao group or individual tour endorsements via NIA app, WeChat & Alipay",
+      "summary_en": "Expands full online passport and HK/Macao/Taiwan permit renewals, expired re-applications, and tour endorsements to 102 pilot cities nationwide effective Jan 1, 2027.",
+      "issued_date": "2026-12-28",
+      "last_verified": "2026-12-31",
+      "primary_gov_url": "https://www.nia.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-9-dec-2026",
+      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/essentials/issue-9-dec-2026"
     }
   ]
 }
