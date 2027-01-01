@@ -3,7 +3,7 @@
     "title": "China Regulatory Compliance Deadlines & Effective Dates Master Ledger (2026–2027)",
     "publisher": "CPCVoice (Independent China Policy Research & Business Intelligence — Not Affiliated with Any Government)",
     "license": "CC BY 4.0",
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "canonical_tracker_hub": "https://www.cpcvoice.com/en/tracker",
     "disclaimer": "Unofficial English regulatory tracking for multinational compliance reference. Always verify binding dates and annexes on official .gov.cn portals."
   },
@@ -31,7 +31,7 @@
     {
       "id": "mofcom-66-2026-cbam",
       "effective_or_deadline_date": "2026-12-31",
-      "milestone_type": "Public Comment Cutoff",
+      "milestone_type": "Public Comment Cutoff (Closed Dec 31, 2026)",
       "lifecycle_status": "Draft for Comment",
       "document_number_en": "MOFCOM Announcement No. 66 [2026]",
       "document_number_zh": "商务部公告2026年第66号",
@@ -42,7 +42,7 @@
       "hs_codes_or_thresholds": "5 structured inquiry pillars on EU CBAM and proposed downstream product expansion; confidential filing available via etrb.mofcom.gov.cn or myjjjblc@mofcom.gov.cn",
       "summary_en": "Final deadline for China-based exporters (including WFOEs and JVs) to submit evidence on EU CBAM trade barriers, cost impacts, and downstream expansion.",
       "issued_date": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://etrb.mofcom.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/mofcom-announcement-66-eu-cbam-consultation-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/mofcom-announcement-66-2026-eu-cbam-consultation"
@@ -51,7 +51,7 @@
       "id": "mof-gacc-sta-31-2026",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date (Pre-2027 Inventory Cutoff)",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "MOF, GACC & STA Announcement No. 31 [2026] & STA Announcement No. 25 [2026]",
       "document_number_zh": "财政部 海关总署 税务总局公告2026年第31号；税务总局公告2026年第25号",
       "issuing_authority": [
@@ -63,7 +63,7 @@
       "hs_codes_or_thresholds": "Cars/EVs >=RMB 900,000 (+10% retail surtax); yachts >5m (10%/15%); jewelry 5% (synthetic gems 0%); Annex 2 (216 lines) & Annex 3 (11 CBEC 8-digit HS lines)",
       "summary_en": "Consumption tax for cars, motorcycles, yachts, and precious jewelry shifts from production/import to retail point of sale; strict inventory separation required for pre-Jan 1 vs. post-Jan 1 stock.",
       "issued_date": "2026-12-14",
-      "last_verified": "2026-12-20",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/mof-gacc-sta-31-consumption-tax-retail-2027",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/mof-gacc-sta-announcement-31-2026-consumption-tax-retail"
@@ -72,7 +72,7 @@
       "id": "ndrc-1741-2026",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "NDRC, NEA & SAMR Document Fa Gai Neng Yuan Gui [2026] No. 1741",
       "document_number_zh": "发改能源规〔2026〕1741号（修订版《售电公司管理办法》）",
       "issuing_authority": [
@@ -84,7 +84,7 @@
       "hs_codes_or_thresholds": ">=RMB 20M capital; >=10 specialists; RMB 2M guarantee floor with daily mark-to-market; paid third-party brokering banned; 5-year term (2027-01-01 to 2031-12-31)",
       "summary_en": "Overhauls China's retail electricity company rules, banning paid intermediary brokering, separating grid affiliates, and tightening bank-guarantee collateral standards for factory PPAs.",
       "issued_date": "2026-12-09",
-      "last_verified": "2026-12-20",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://www.ndrc.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ndrc-1741-retail-electricity-rules-2027",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ndrc-nea-1741-2026-retail-electricity-measures"
@@ -93,7 +93,7 @@
       "id": "ndrc-nea-1770-2026",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "NDRC & NEA Circular Fa Gai Neng Yuan [2026] No. 1770",
       "document_number_zh": "发改能源〔2026〕1770号（关于核发核电零碳电力证书的通知）",
       "issuing_authority": [
@@ -104,7 +104,7 @@
       "hs_codes_or_thresholds": "1 certificate = 1,000 kWh (1 MWh) nuclear output (grid-connected & self-consumed); 2-year validity; monthly unit issuance by 22nd; non-tradable at launch; independently managed & separately accounted from renewable GECs; 6.5 g CO2e/kWh official nuclear footprint factor; companion NEA emblem call closes 2027-01-15",
       "summary_en": "Establishes China's first dedicated national environmental-attribute credential for nuclear power starting January 1, 2027 to substantiate non-fossil electricity consumption claims and product carbon footprints while keeping nuclear certificates non-tradable and separate from renewable GECs.",
       "issued_date": "2026-12-17",
-      "last_verified": "2026-12-24",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261217_1410678.html",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ndrc-nea-1770-nuclear-zero-carbon-certificates-2027",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ndrc-nea-1770-2026-nuclear-zero-carbon-certificates"
@@ -113,7 +113,7 @@
       "id": "gacc-167-168-2026",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "GACC Announcements No. 167 & 168 [2026]",
       "document_number_zh": "海关总署公告2026年第167、168号",
       "issuing_authority": [
@@ -123,7 +123,7 @@
       "hs_codes_or_thresholds": "Mandatory 6-point customs broker reasonable due-diligence verification and updated AEO credit administration rules",
       "summary_en": "Enforces pre-filing reasonable review obligations for customs brokers and updated AEO credit rules across PRC ports, directly impacting anti-dumping and regulated imports.",
       "issued_date": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://online.customs.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-5-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/gacc-announcements-167-168-2026-customs-due-diligence"
@@ -132,7 +132,7 @@
       "id": "mof-sta-2-2026-battery",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "MOF & STA Announcement No. 2 [2026]",
       "document_number_zh": "财政部 税务总局公告2026年第2号",
       "issuing_authority": [
@@ -143,7 +143,7 @@
       "hs_codes_or_thresholds": "Battery export VAT rebate cut to 0% (following solar PV elimination in April 2026)",
       "summary_en": "Eliminates export VAT rebates for PRC battery exports effective January 1, 2027, reshaping FOB pricing for global EV and energy-storage buyers.",
       "issued_date": "2026-01-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://www.mof.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-7-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/mof-sta-announcement-2-2026-export-rebates"
@@ -152,7 +152,7 @@
       "id": "state-council-order-853",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "State Council Order No. 853",
       "document_number_zh": "国务院令第853号（《生产安全事故隐患排查治理条例》）",
       "issuing_authority": [
@@ -162,7 +162,7 @@
       "hs_codes_or_thresholds": "6 chapters, 60 articles: mandatory closed-loop hazard rectification ledgers, contractor safety vetting, internal whistleblower rewards, administrative-criminal linkage",
       "summary_en": "Codifies nationwide industrial safety hazard governance across all China manufacturing, logistics, and operating entities, including WFOEs and joint ventures.",
       "issued_date": "2026-12-09",
-      "last_verified": "2026-12-20",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://www.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-7-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/essentials/issue-7-dec-2026"
@@ -171,7 +171,7 @@
       "id": "ndrc-order-52-and-nssf-117",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "NDRC Order No. 52 & MOF/MOHRSS Order No. 117",
       "document_number_zh": "国家发改委令第52号；财政部 人社部令第117号",
       "issuing_authority": [
@@ -183,7 +183,7 @@
       "hs_codes_or_thresholds": "Fair & open power grid access for renewables/storage (Order 52); NSSF domestic allocation expanded to REITs, ETFs, CDRs & hedging derivatives (Order 117, 59 articles)",
       "summary_en": "Strengthens fair power-grid interconnection parity alongside retail power reforms, while modernizing National Social Security Fund domestic investment rules.",
       "issued_date": "2026-11-24",
-      "last_verified": "2026-12-20",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://www.ndrc.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-7-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/essentials/issue-7-dec-2026"
@@ -291,7 +291,7 @@
       "id": "pingtan-cai-guan-shui-35-2026",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "MOF, GACC & STA Cai Guan Shui [2026] No. 35",
       "document_number_zh": "财关税〔2026〕35号（关于平潭综合实验区货物进出口税收政策的通知）",
       "issuing_authority": [
@@ -303,7 +303,7 @@
       "hs_codes_or_thresholds": "First-line open / second-line controlled import-export tax regime for Pingtan main island; narrowed non-exempt list; non-bonded negative list abolished; mainland production inputs eligible for VAT/consumption-tax rebate; repeals Cai Guan Shui [2013] No. 62",
       "summary_en": "Replaces 2013 Pingtan import tax rules with a Hainan-modeled two-tier customs tax framework effective Jan 1, 2027.",
       "issued_date": "2026-11-30",
-      "last_verified": "2026-12-24",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://www.mof.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-8-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/analysis/hainan-ftp-customs-closure-zero-tariff-regime"
@@ -332,7 +332,7 @@
       "id": "ctc-7-2026-2027-tariff-plan",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "CTC Announcement No. 7 [2026] & No. 8 [2026]",
       "document_number_zh": "税委会公告2026年第7号、第8号（2027年关税调整方案与进出口税则）",
       "issuing_authority": [
@@ -344,7 +344,7 @@
       "hs_codes_or_thresholds": "936 provisional import tariff lines (excl. TRQs); 8 TRQs; 107 export tariff lines (68 provisional); 8,982 national subheadings & 201 notes; new HS codes 8507.8010 (sodium-ion batteries), 2710.1221 (bio-naphtha), 8433.1110 (lawn robots), 6910.1011 (smart toilets); provisional relief cancelled for needle looms, LCD glass substrates & barium nitrate",
       "summary_en": "Implements China's 2027 annual tariff book effective Jan 1, 2027, cutting duties on clean-tech, mineral, and healthcare inputs while creating 14 new/split 8-digit HS codes and updating LDC/Africa zero-tariff tracks.",
       "issued_date": "2026-12-28",
-      "last_verified": "2026-12-29",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ctc-announcement-7-2027-tariff-adjustment-plan",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ctc-announcement-7-2026-2027-tariff-adjustment-plan"
@@ -353,7 +353,7 @@
       "id": "ndrc-mof-1897-2026",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date (Program Ends 2027-12-31)",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "NDRC & MOF Circular Fa Gai Huan Zi [2026] No. 1897",
       "document_number_zh": "发改环资〔2026〕1897号（2027年“两新”政策通知）",
       "issuing_authority": [
@@ -364,7 +364,7 @@
       "hs_codes_or_thresholds": "NEV cars/pickups only: 12% scrap (RMB 20k), 8% swap (15k), 6% direct-buy (13k); cleaning robots 15% (RMB 500); gas fittings 50%; Grade-1 stoves/toilets 15% (500); elder-care bath 30% (500); northern boilers 30% (1.8k) / 50% (3k); 9:1 split (85/90/95%); unused central funds clawed back 2027-12-31",
       "summary_en": "Sets China's 2027 equipment-upgrade and consumer trade-in subsidies (Jan 1–Dec 31, 2027), shifting central auto funds exclusively to NEVs, adding household cleaning robots, dropping general appliances/3C, and reaffirming equal access for foreign-invested enterprises.",
       "issued_date": "2026-12-29",
-      "last_verified": "2026-12-30",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/ndrc-mof-1897-2027-equipment-upgrade-trade-in-policy",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/ndrc-mof-1897-2026-2027-equipment-upgrade-trade-in"
@@ -373,7 +373,7 @@
       "id": "mof-sta-33-2026-deed-tax",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date (Non-Retroactive)",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "MOF & STA Announcement No. 33 [2026]",
       "document_number_zh": "财政部 税务总局公告2026年第33号（明确契税有关事项）",
       "issuing_authority": [
@@ -384,7 +384,7 @@
       "hs_codes_or_thresholds": "Excludes lawfully exempted urban infrastructure fees from land-grant deed tax base (90-day filing if revoked); includes mandatory in-kind facility handovers (construction + purchase cost or off-site fee, excl. owner-shared facilities); includes installment interest & late land-grant penalties (excl. delayed construction/completion penalties); allocated-to-equity land conversions taxed on capitalized state equity",
       "summary_en": "Clarifies four PRC land-grant deed tax calculation rules effective Jan 1, 2027 (non-retroactive), impacting industrial-park, factory, and logistics land acquisitions.",
       "issued_date": "2026-12-28",
-      "last_verified": "2026-12-31",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://www.chinatax.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-9-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/essentials/issue-9-dec-2026"
@@ -393,7 +393,7 @@
       "id": "nia-10-2026-online-passports",
       "effective_or_deadline_date": "2027-01-01",
       "milestone_type": "Effective Date",
-      "lifecycle_status": "Issued (Pending Effective)",
+      "lifecycle_status": "Effective",
       "document_number_en": "NIA Announcement No. 10 [2026]",
       "document_number_zh": "国家移民管理局公告2026年第10号（扩大出入境证件“全程网办”范围）",
       "issuing_authority": [
@@ -403,10 +403,31 @@
       "hs_codes_or_thresholds": "Expands full online exit-entry processing by +52 cities (50 to 102 total) for eligible PRC citizens aged 16+; adds expired-document re-applications and simultaneous HK/Macao group or individual tour endorsements via NIA app, WeChat & Alipay",
       "summary_en": "Expands full online passport and HK/Macao/Taiwan permit renewals, expired re-applications, and tour endorsements to 102 pilot cities nationwide effective Jan 1, 2027.",
       "issued_date": "2026-12-28",
-      "last_verified": "2026-12-31",
+      "last_verified": "2027-01-01",
       "primary_gov_url": "https://www.nia.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-9-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/essentials/issue-9-dec-2026"
+    },
+    {
+      "id": "prc-financial-law-2027",
+      "effective_or_deadline_date": "2027-04-01",
+      "milestone_type": "Effective Date",
+      "lifecycle_status": "Issued (Pending Effective)",
+      "document_number_en": "PRC Presidential Orders No. 92 & No. 93 [2026]",
+      "document_number_zh": "中华人民共和国主席令第92号、第93号（《金融法》及修订版《银行业监督管理法》）",
+      "issuing_authority": [
+        "NPCSC",
+        "PBOC",
+        "NFRA"
+      ],
+      "topic": "policy-governance",
+      "hs_codes_or_thresholds": "Foundational PRC Financial Law, revised Banking Supervision Law, and amended PBOC Law adopted Dec 31, 2026 at the 26th Session of the 14th NPCSC; unified macro-prudential oversight & financial risk resolution framework effective Apr 1, 2027",
+      "summary_en": "Enacts China's foundational Financial Law alongside revised Banking Supervision Law and PBOC Law amendments, entering force Apr 1, 2027.",
+      "issued_date": "2026-12-31",
+      "last_verified": "2027-01-01",
+      "primary_gov_url": "https://www.npc.gov.cn",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-9-dec-2026",
+      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker"
     }
   ]
 }
