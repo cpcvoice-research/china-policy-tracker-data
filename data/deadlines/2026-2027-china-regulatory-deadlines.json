@@ -3,7 +3,7 @@
     "title": "China Regulatory Compliance Deadlines & Effective Dates Master Ledger (2026–2027)",
     "publisher": "CPCVoice (Independent China Policy Research & Business Intelligence — Not Affiliated with Any Government)",
     "license": "CC BY 4.0",
-    "last_verified": "2027-01-01",
+    "last_verified": "2027-01-02",
     "canonical_tracker_hub": "https://www.cpcvoice.com/en/tracker",
     "disclaimer": "Unofficial English regulatory tracking for multinational compliance reference. Always verify binding dates and annexes on official .gov.cn portals."
   },
@@ -428,6 +428,25 @@
       "primary_gov_url": "https://www.npc.gov.cn",
       "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/essentials/issue-9-dec-2026",
       "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker"
+    },
+    {
+      "id": "npc-draft-ai-law-2026",
+      "effective_or_deadline_date": "2027-01-29",
+      "milestone_type": "Public Comment Cutoff",
+      "lifecycle_status": "Draft for Comment",
+      "document_number_en": "Draft Artificial Intelligence Law of the PRC (14th NPCSC 26th Session)",
+      "document_number_zh": "《中华人民共和国人工智能法（草案）》（6章81条）",
+      "issuing_authority": [
+        "NPCSC"
+      ],
+      "topic": "digital-data",
+      "hs_codes_or_thresholds": "6 chapters, 81 articles: Art. 3 extraterritorial scope (domestic, inbound AI services, harmful overseas conduct); dual-track Critical AI (CAC General-Purpose vs. line-ministry Sectoral); Art. 52 4 extreme risks (autonomous escape/manipulation, CBRN proliferation, highly autonomous cyberattacks); Art. 74 open-source tort safe harbor (except intent/gross negligence); Ch. 5 fines up to RMB 10M (entities) / RMB 1M (individuals), data deletion & system shutdown/destruction",
+      "summary_en": "30-day public consultation closing Jan 29, 2027 on China's first comprehensive 81-article AI Law draft released Dec 31, 2026 (online via npc.gov.cn / flk.npc.gov.cn).",
+      "issued_date": "2026-12-31",
+      "last_verified": "2027-01-02",
+      "primary_gov_url": "https://www.npc.gov.cn/",
+      "cpcvoice_analysis_url": "https://www.cpcvoice.com/en/analysis/china-draft-ai-law-81-articles-2027",
+      "cpcvoice_tracker_url": "https://www.cpcvoice.com/en/tracker/npc-draft-ai-law-2026-consultation"
     }
   ]
 }
